@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" width="640" height="450" fill="none">
+<title>A three-eyed calico losing a battle with a handheld console</title>
+<defs>
+  <path id="head" d="M151 203Q131 150 151 47L191 66 189 42Q232 61 264 96Q286 88 311 90L302 71 341 88 358 67 365 90Q386 89 405 100Q443 56 496 40L491 67 518 54Q530 141 502 205L524 197 499 233 527 236 494 252Q447 324 314 316Q206 313 155 258L122 249 151 232 122 217Z"/>
+  <clipPath id="mask"><use href="#head"/></clipPath>
+  <g id="spark" fill="#ffbc45" stroke="#211823" stroke-width="6"><path d="M0 -32Q3 -6 22 0Q4 4 0 31Q-5 5 -23 0Q-4 -5 0 -32Z"/></g>
+  <g id="paw" stroke="#211823" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-39 1Q-47 -40 -17 -44C-5 -54 27 -48 32 -29Q54 15 33 33Q24 42 13 34Q4 47 -10 37Q-30 43 -34 22Z" fill="#fff1d2"/>
+    <path d="M-10 37L-14 17M13 34L10 15" stroke-width="6"/>
+  </g>
+</defs>
+<ellipse cx="327" cy="405" rx="226" ry="15" fill="#947678" opacity=".23"/>
+<g stroke-linejoin="round" stroke-linecap="round" stroke="#211823">
+  <path d="M212 358C94 402 37 331 65 285Q81 255 104 274C123 293 89 304 108 323Q130 342 194 316" fill="#eb8754" stroke-width="12"/>
+  <path d="M72 272Q90 253 109 276Q119 288 107 306L62 297Z" fill="#fff1d2" stroke-width="8"/>
+  <path d="M111 330L102 359M147 330L145 370" stroke-width="15"/>
+  <path d="M189 374Q139 343 192 269L454 261Q539 352 442 392" fill="#514454" stroke-width="10"/>
+  <g transform="rotate(-5 321 195)">
+    <use href="#head" fill="#fff1d2" stroke-width="17" stroke="#fff1d2"/>
+    <g clip-path="url(#mask)" stroke="none">
+      <path d="M119 73L265 43Q310 141 255 191T105 260" fill="#ed8651"/>
+      <path d="M388 81Q344 162 429 221Q462 249 518 228L544 22Z" fill="#514454"/>
+      <path d="M135 218Q249 328 499 231L481 355 122 342Z" fill="#dbb99e"/>
+      <path d="M208 65L219 105 232 83M237 82L242 121 263 94M136 183L186 179 143 163" fill="#8b4941"/>
+    </g>
+    <use href="#head" stroke-width="11"/>
+    <path d="M171 143L169 81 233 122 206 124 211 135Z M431 125L491 82 477 150 462 132 450 140Z" fill="#f59090" stroke-width="7"/>
+    <path d="M205 236Q235 267 278 240M378 245Q404 262 446 231" stroke-width="5"/>
+    <g stroke-width="9" fill="#fffdf3">
+      <path d="M187 192C188 115 289 116 296 193C302 268 183 263 187 192Z"/>
+      <path d="M361 193C364 117 470 123 469 195C471 264 355 267 361 193Z"/>
+      <path d="M288 145Q324 90 366 142Q331 194 288 145Z" fill="#ffbe47"/>
+    </g>
+    <g stroke="none" fill="#211823">
+      <ellipse cx="258" cy="206" rx="20" ry="33"/>
+      <ellipse cx="399" cy="208" rx="20" ry="33"/>
+      <path d="M326 122Q346 145 327 164Q309 145 326 122"/>
+      <circle cx="266" cy="192" r="7" fill="#fff"/>
+      <circle cx="407" cy="194" r="7" fill="#fff"/>
+    </g>
+    <path d="M309 254Q326 304 349 254" fill="#ed7584" stroke-width="7"/>
+    <path d="M292 242Q305 270 328 241Q349 268 364 239" stroke-width="8"/>
+    <path d="M313 228Q326 219 342 228L328 241Z" fill="#f5898b" stroke-width="6"/>
+    <path d="M183 226L99 211M180 244L86 251M468 229L549 213M466 242L543 254" stroke-width="7"/>
+    <path d="M306 183L302 192M348 182L352 190" stroke-width="5"/>
+  </g>
+  <g transform="rotate(6 318 345)">
+    <rect x="136" y="286" width="370" height="120" rx="38" fill="#211823" stroke="#fff1d2" stroke-width="17"/>
+    <rect x="136" y="286" width="370" height="120" rx="38" fill="#453e51" stroke-width="11"/>
+    <path d="M208 287H174Q136 287 136 325V368Q136 405 174 405H208Z" fill="#4fcad1" stroke-width="9"/>
+    <path d="M435 287H469Q506 287 506 325V368Q506 405 469 405H435Z" fill="#ff6862" stroke-width="9"/>
+    <path d="M150 365V326Q150 302 173 302M447 301H470Q492 301 492 325" stroke="#fff7db" stroke-width="5" opacity=".72"/>
+    <path d="M221 390H420M327 390V365" stroke-width="5"/>
+    <g fill="#fff1d2" stroke="none">
+      <path d="M301 344C285 364 312 358 320 356C328 355 356 367 341 344Q321 315 301 344Z"/>
+      <ellipse cx="298" cy="330" rx="6" ry="9" transform="rotate(-30 298 330)"/>
+      <ellipse cx="312" cy="319" rx="6" ry="9"/><ellipse cx="329" cy="319" rx="6" ry="9"/>
+      <ellipse cx="343" cy="330" rx="6" ry="9" transform="rotate(30 343 330)"/>
+    </g>
+    <use href="#paw" transform="translate(213 306) rotate(-17) scale(1.02)"/>
+    <use href="#paw" transform="translate(431 303) rotate(21)"/>
+  </g>
+  <path d="M74 163L46 144M81 141L68 106M544 170L570 141M559 179L603 169" stroke="#e7754e" stroke-width="9"/>
+  <use href="#spark" transform="translate(99 67) rotate(10)"/>
+  <use href="#spark" transform="translate(559 310) scale(1.24)"/>
+  <use href="#spark" transform="translate(556 85) scale(.64)"/>
+</g>
+</svg>
