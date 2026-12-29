@@ -1,30 +1,6 @@
-<p align="center">
-  <a href="README.en.md">English</a>
-</p>
+# MewgenicsNX 1.0.0 · Unified
 
-<p align="center">
-  <img src="assets/cat.svg" width="330" alt="Трёхглазый кот увлёкся игрой на портативной консоли">
-</p>
-
-<h1 align="center">MewgenicsNX</h1>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Switch-1st_gen-E85648?style=flat-square" alt="Nintendo Switch, first generation">
-  <img src="https://img.shields.io/badge/Mewgenics-1.0.0-C57737?style=flat-square" alt="Mewgenics 1.0.0">
-  <a href="https://github.com/traumzip/Ounce2NX/tree/v0.1.7.1"><img src="https://img.shields.io/badge/Ounce2NX-0.1.7.1-22888B?style=flat-square" alt="Ounce2NX 0.1.7.1"></a>
-</p>
-
-<p align="center">
-  Mewgenics для Nintendo Switch первого поколения. Меняйте графику прямо в паузе, выбирайте детализацию фонов и задавайте частоту кадров через FPSLocker.
-</p>
-
-<p align="center">
-  <a href="https://github.com/MMGGAAS3-git/MewgenicsNX/releases"><b>Скачать</b></a> &nbsp;·&nbsp;
-  <a href="#install">Установка</a> &nbsp;·&nbsp;
-  <a href="#graphics">Графика</a> &nbsp;·&nbsp;
-  <a href="#help">Если что-то пошло не так</a> &nbsp;·&nbsp;
-  <a href="patches/">Исходный патч</a>
-</p>
+[English](README.en.md) · [Скачать NSP на Archive.org](https://archive.org/details/mewgenics-1.0.0-unified-full)
 
 Я собрал **Unified** на базе [Ounce2NX](https://github.com/traumzip/Ounce2NX). Игровые данные, шейдеры, оба варианта фонов и приложение настроек входят в один NSP. Для переключения между детальными и лёгкими сценами достаточно изменить один пункт в игре и перезапустить её.
 
@@ -34,31 +10,25 @@
 <a id="install"></a>
 ## Установка через DBI
 
-Проверяйте наличие всех трёх частей в [Releases](https://github.com/MMGGAAS3-git/MewgenicsNX/releases). Пока там нет релиза с тремя томами, полный пакет ещё недоступен. Кнопка **Code → Download ZIP** скачивает только репозиторий.
+Нужны Switch первого поколения с настроенной [средой Ounce2NX](https://github.com/traumzip/Ounce2NX/blob/v0.1.7.1/README.md#what-you-need), [DBI](https://github.com/rashevskyv/dbi), USB-кабель с передачей данных. Оставьте по 6 ГБ на ПК и microSD. Диск для загрузки должен поддерживать файлы больше 4 ГиБ. Ounce2NX settings уже входит в комплект.
 
-Нужны Switch первого поколения с настроенной [средой Ounce2NX](https://github.com/traumzip/Ounce2NX/blob/v0.1.7.1/README.md#what-you-need), [DBI](https://github.com/rashevskyv/dbi), USB-кабель с передачей данных и [7-Zip](https://www.7-zip.org/). Устанавливать Ounce2NX settings отдельно не требуется. Оставьте **11 ГБ на ПК** для архива и распаковки и **около 6 ГБ на microSD**. На ПК используйте диск, поддерживающий файлы больше 4 ГиБ.
+**Переходите с версии с отдельными данными?** У обеих сборок один ID игры. Сохраните прежний установщик и внешние данные для отката. Сохранения удалять не нужно.
 
-1. В [Releases](https://github.com/MMGGAAS3-git/MewgenicsNX/releases) откройте **MewgenicsNX 1.0.0 · Unified → Assets**. Скачайте в одну папку все три части с окончаниями **`.7z.001`**, **`.7z.002`**, **`.7z.003`**. В архивах *Source code* находятся исходники патча.
-2. Откройте в 7-Zip **первую часть** `MewgenicsNX-1.0.0.7z.001` и нажмите **Извлечь**. Остальные части подключатся автоматически. Получится один файл `Mewgenics-1.0.0-Unified-Full.nsp`.
-3. Подключите консоль к ПК. В DBI выберите **Run MTP responder**. В проводнике откройте **Switch → 5: SD Card install**. В некоторых версиях папка называется **5: SD install**.
-4. Перетащите туда **только распакованный NSP**. Раздел **1: SD Card** предназначен для обычного копирования. Заранее переносить папку `switch` или части архива на карту не нужно.
-5. Дождитесь сообщения DBI об успешной установке. Выйдите из MTP и DBI, затем откройте Mewgenics из **HOME**. При первом запуске среда создаст служебные файлы на microSD.
+1. На странице [Archive.org](https://archive.org/details/mewgenics-1.0.0-unified-full) откройте **Download Options → Show All** и скачайте только `Mewgenics-1.0.0-Unified-Full.nsp` (5 170 976 472 байта). Распаковка не нужна.
+2. Подключите Switch к ПК по USB. В DBI выберите **Run MTP responder**.
+3. В проводнике откройте **Switch → 5: SD Card install** (или **5: SD install**) и перетащите туда NSP. Папка **1: SD Card** просто копирует файлы. Отдельно переносить папку `switch` не нужно.
+4. Дождитесь сообщения об успешной установке на экране DBI. Выйдите из MTP и DBI, затем запустите Mewgenics из **HOME**.
 
-<details>
-<summary><b>Как проверить загрузку и распаковку</b></summary>
+### Проверка загрузки
 
-В релизе есть `SHA256SUMS.txt` для трёх частей. В Linux в папке загрузки выполните `sha256sum -c SHA256SUMS.txt`. В Windows откройте PowerShell в этой папке и выполните `Get-FileHash .\MewgenicsNX-1.0.0.7z.* -Algorithm SHA256`. Сравните результаты с файлом контрольных сумм.
+В папке загрузки выполните команду для своей системы и сравните SHA-256 со значением ниже. Если сумма отличается, скачайте файл заново до установки.
 
-Распакованный NSP должен занимать **5 170 976 472 байта**. Его SHA-256
+- Windows PowerShell — `Get-FileHash .\Mewgenics-1.0.0-Unified-Full.nsp -Algorithm SHA256`
+- Linux — `sha256sum Mewgenics-1.0.0-Unified-Full.nsp`
 
 ```text
 a83d5666675aee651ae032ee330a8ca0fa5e49df8593eef1ac5efe7699fc8964
 ```
-
-</details>
-
-> [!IMPORTANT]
-> **Если уже установлена версия с отдельной папкой данных**, у неё тот же Title ID `01001C6A0AB5E000`. Обе сборки используют одну плитку HOME. Перед заменой сделайте резервную копию сохранений и настроек. Сохраните прежний установщик и внешние файлы для отката. См. [рекомендации Ounce2NX по переустановке](https://github.com/traumzip/Ounce2NX/blob/v0.1.7.1/docs/gui.md#the-nsp-file). Не удаляйте сохранения.
 
 <a id="graphics"></a>
 ## Пауза → Настройки графики
@@ -82,12 +52,6 @@ a83d5666675aee651ae032ee330a8ca0fa5e49df8593eef1ac5efe7699fc8964
 <a id="help"></a>
 ## Если что-то пошло не так
 
-<details>
-<summary><b>7-Zip просит следующий том</b></summary>
-
-Проверьте, что все три части лежат рядом и браузер не добавил к имени суффикс вроде `(1)`. Сверьте контрольные суммы и повторно скачайте только повреждённую часть. Открывайте файл с окончанием `.001`.
-
-</details>
 
 <details>
 <summary><b>NSP исчез из папки или проводник сообщил об ошибке</b></summary>
@@ -111,9 +75,4 @@ a83d5666675aee651ae032ee330a8ca0fa5e49df8593eef1ac5efe7699fc8964
 В [Issues](https://github.com/MMGGAAS3-git/MewgenicsNX/issues) укажите модель консоли, версии системы и Atmosphère, момент сбоя и код ошибки. Уберите личные данные из фрагментов журнала. Не прикладывайте ключи, дампы и сохранения.
 
 </details>
-
-## Как устроен проект
-
-[Патч Unified](patches/) добавляет страницу графики, хранение настроек и связь с FPSLocker. [Ounce2NX](https://github.com/traumzip/Ounce2NX) предоставляет среду запуска. На ПК проверены три компонента NSP, значок, 19 встроенных файлов и индекс из 20 756 записей. Стабильность FPS в бою, все ролики и загрузка сохранений в полном пакете пока не проверены.
-
 Независимый проект. Авторы Mewgenics — Эдмунд Макмиллен и Тайлер Глейел. [MIT](LICENSE) относится к исходному патчу. Права на игру и её материалы остаются у правообладателей. [Лицензии сторонних компонентов](https://github.com/traumzip/Ounce2NX/blob/v0.1.7.1/docs/licences.md).
